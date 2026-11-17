@@ -35,6 +35,7 @@ Tất cả video thành phẩm, chia theo sản phẩm. Bấm "Xem / tải" đ�
 
 | Video | Ngày làm | Dài | Âm thanh | Đã đăng | Xem / tải |
 |---|---|---|---|---|---|
+| Góc người vợ, 3D xen cảnh tại quầy | 17/11 | 38s | giọng + nhạc | chưa | [Xem / tải](https://raw.githubusercontent.com/nguyenthioanh22021989-droid/video-vy-oanh/main/black-maca/video-black-maca-goc-nguoi-vo-40s-giong-nhac.mp4) |
 | 3D xen cảnh tại quầy, dấu hiệu yếu thận | 11/10 | 36s | giọng + nhạc | Page 12/10 | [Xem / tải](https://raw.githubusercontent.com/nguyenthioanh22021989-droid/video-vy-oanh/main/black-maca/video-black-maca-3d-35s-giong-nhac.mp4) |
 | 4 clip tư vấn tại quầy | 11/10 | 34s | giọng | chưa | [Xem / tải](https://raw.githubusercontent.com/nguyenthioanh22021989-droid/video-vy-oanh/main/black-maca/video-black-maca-tai-quay-giong.mp4) |
 | 3D lọ xoay, giới thiệu sản phẩm | 02/10 | 37s | giọng | TikTok + page 02/10 | [Xem / tải](https://raw.githubusercontent.com/nguyenthioanh22021989-droid/video-vy-oanh/main/maca/video-black-maca-ginseng-giong-4k.mp4) |
@@ -103,4 +104,4 @@ Tất cả video thành phẩm, chia theo sản phẩm. Bấm "Xem / tải" đ�
 |---|---|---|---|---|---|
 | Video TikTok | 28/09 | 20s | không tiếng | chưa | [Xem / tải](https://raw.githubusercontent.com/nguyenthioanh22021989-droid/video-vy-oanh/main/cu/video-ginsengmin-tiktok.mp4) |
 
-Tổng: 51 video. Cập nhật 16/10/2026.
+Tổng: 52 video. Cập nhật 17/11/2026.
