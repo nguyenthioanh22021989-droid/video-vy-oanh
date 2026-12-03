@@ -31,6 +31,12 @@ Tất cả video thành phẩm, chia theo sản phẩm. Bấm "Xem / tải" đ�
 | 9. Gội đúng cách | 14/10 | 14s | giọng + nhạc | chưa | [Xem / tải](https://raw.githubusercontent.com/nguyenthioanh22021989-droid/video-vy-oanh/main/conadin/video-conadin-09-goi-dung-cach-giong.mp4) |
 | 10. Dầu gội gàu chính hãng | 14/10 | 14s | giọng + nhạc | chưa | [Xem / tải](https://raw.githubusercontent.com/nguyenthioanh22021989-droid/video-vy-oanh/main/conadin/video-conadin-10-chinh-hang-cpc1-giong.mp4) |
 
+## Viên Ăn Ngủ Ngon Đông trùng hạ thảo
+
+| Video | Ngày làm | Dài | Âm thanh | Đã đăng | Xem / tải |
+|---|---|---|---|---|---|
+| Hoạt hình mất ngủ, giới thiệu sản phẩm | 03/12 | 44s | giọng + nhạc | chưa | [Xem / tải](https://raw.githubusercontent.com/nguyenthioanh22021989-droid/video-vy-oanh/main/an-ngu-ngon/video-an-ngu-ngon-hoat-hinh-giong-nhac.mp4) |
+
 ## Black Maca & Ginseng Premium
 
 | Video | Ngày làm | Dài | Âm thanh | Đã đăng | Xem / tải |
@@ -104,4 +110,4 @@ Tất cả video thành phẩm, chia theo sản phẩm. Bấm "Xem / tải" đ�
 |---|---|---|---|---|---|
 | Video TikTok | 28/09 | 20s | không tiếng | chưa | [Xem / tải](https://raw.githubusercontent.com/nguyenthioanh22021989-droid/video-vy-oanh/main/cu/video-ginsengmin-tiktok.mp4) |
 
-Tổng: 52 video. Cập nhật 17/11/2026.
+Tổng: 53 video. Cập nhật 03/12/2026.
